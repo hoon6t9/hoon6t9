@@ -1,3 +1,5 @@
-# hoon6t9
+# Hoon Profile
 
-Initial repository setup. Website changes are proposed on a separate branch.
+A responsive premium personal profile built with plain HTML, CSS, and JavaScript.
+
+Open `index.html` directly in a browser or serve the folder with a local static server.
